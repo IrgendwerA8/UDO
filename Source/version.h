@@ -26,7 +26,7 @@
 *-------------------------------------------------------------------------------
 *
 *  Author       : Dirk Hagedorn (udo@dirk-hagedorn.de)
-*  Co-Authors   : Gerhard Stoll (ggs), Ulf Dunkel
+*  Co-Authors   : Gerhard Stoll (ggs), Ulf Dunkel, Christian Krueger
 *  Write access : ggs, fd
 *
 *  Notes        : Please add yourself as co-author when you change this file.
@@ -88,6 +88,8 @@
 *    ggs Apr 16: copyright year updated
 *  2017:
 *    fd  Feb 08: v7.04 ()
+*  2026:
+*    ck  Feb 12: v7.05 ()
 *
 ******************************************|************************************/
 
@@ -119,14 +121,14 @@
    /* --- Release-Nummer und Patchlevel setzen --- */
 
 #define UDO_REL     "7"
-#define UDO_SUBVER  "04"
-#define UDO_BUILD   "(1296)"
+#define UDO_SUBVER  "05"
+#define UDO_BUILD   "()"
 #define UDO_URL     "http://www.udo-open-source.org/"
 #define UDO_MADE    "Made with UDO"
 
    /* --- Copyright Meldung --- */
 
-#define COPYRIGHT           "Copyright (C) 1995-2001 by Dirk Hagedorn\nCopyright (C) 2001-2014 by The UDO Community"
+#define COPYRIGHT           "Copyright (C) 1995-2001 by Dirk Hagedorn\nCopyright (C) 2001-2026 by The UDO Community"
 #define UDO_COPYRIGHT_TEXT  "Copyright (!copyright) 1995-2001 by Dirk Hagedorn\t(!nl)\nCopyright (!copyright) since 2001 by The UDO Community\t(!nl)\n"
 
    /* --- Zeichensaetze --- */

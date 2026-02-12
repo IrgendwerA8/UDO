@@ -52,7 +52,8 @@
 *    fd  Mar 05: file tidied up
 *    fd  Mar 06: read_cliopt_file() decomposes arguments from read file (finally)
 *    fd  Mar 12: using my_str...()
-*
+*  2026:
+*    ck  Feb 12: increase program name (path) length to fix crash
 ******************************************|************************************/
 
 /*******************************************************************************
@@ -67,7 +68,7 @@ const char *id_cli_c = "@(#) cli.c       $DATE$";
 #endif
 
 
-
+#define MAXPROGRAMLEN 256
 
 
 /*******************************************************************************
@@ -181,7 +182,7 @@ typedef struct _cliopt                    /* command line options */
 *
 ******************************************|************************************/
 
-LOCAL char      strPrgname[33];           /* der Name dieses Programms */
+LOCAL char      strPrgname[MAXPROGRAMLEN]; /* der Name dieses Programms */
 LOCAL t_lang    eLanguage;                /* Sprache */
 
 LOCAL BOOLEAN   bHoldKey;
